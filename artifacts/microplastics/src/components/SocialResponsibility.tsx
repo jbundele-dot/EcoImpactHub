@@ -1,3 +1,5 @@
+import Cite from "./Cite";
+
 export default function SocialResponsibility() {
   const scales = [
     {
@@ -20,7 +22,7 @@ export default function SocialResponsibility() {
       bg: "hsl(158 60% 38% / 0.08)",
       actions: [
         "Organize beach and river cleanup events",
-        "Advocate for microplastic filtration at local water plants",
+        "Advocate for microplastic filtration at local water treatment plants",
         "Push for plastic bans in your municipality",
         "Support local zero-waste initiatives",
         "Educate others — awareness is the first step",
@@ -33,7 +35,7 @@ export default function SocialResponsibility() {
       bg: "hsl(38 92% 50% / 0.08)",
       actions: [
         "Eliminate unnecessary plastic packaging",
-        "Invest in genuinely circular materials (not greenwashing)",
+        "Invest in genuinely circular materials — not greenwashing",
         "Fund microplastic filtration in manufacturing wastewater",
         "Be transparent about product plastic content",
         "Support extended producer responsibility schemes",
@@ -45,20 +47,13 @@ export default function SocialResponsibility() {
       color: "hsl(262 60% 50%)",
       bg: "hsl(262 60% 50% / 0.08)",
       actions: [
-        "Global plastics treaty — legally binding reductions",
+        "Global plastics treaty with legally binding reduction targets",
         "Mandatory microplastic filtration standards for wastewater",
         "Extended producer responsibility legislation",
         "Bans on microbeads in personal care products",
-        "Funding for microplastic environmental remediation",
+        "Funding for microplastic environmental remediation research",
       ],
     },
-  ];
-
-  const greenwashingPoints = [
-    "The Alliance to End Plastic Waste pledged $1.5B but achieved just 0.2% of its diversion target",
-    "'Circular economy' narratives often exclude actual production reduction",
-    "Voluntary corporate pledges consistently fall short of what science demands",
-    "Industry lobbying has delayed regulatory action for decades",
   ];
 
   return (
@@ -71,38 +66,25 @@ export default function SocialResponsibility() {
             <span className="gradient-text">Responsible?</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-            The microplastics crisis is a product of how our society produces and disposes
-            of plastic. Solving it requires action at every level — individual, community,
-            corporate, and governmental.
+            The microplastics crisis is a product of how our society produces and disposes of
+            plastic. Solving it requires action at every level — individual, community, corporate,
+            and governmental.
           </p>
         </div>
 
-        {/* Shared responsibility */}
         <div className="section-reveal grid md:grid-cols-2 gap-5 mb-12">
           {scales.map((scale, i) => (
-            <div
-              key={i}
-              className="stat-card rounded-3xl p-7 border"
-              style={{ background: scale.bg, borderColor: `${scale.color}25` }}
-            >
+            <div key={i} className="stat-card rounded-3xl p-7 border" style={{ background: scale.bg, borderColor: `${scale.color}25` }}>
               <div className="flex items-center gap-3 mb-4">
-                <div
-                  className="w-12 h-12 rounded-2xl flex items-center justify-center text-2xl"
-                  style={{ background: `${scale.color}15` }}
-                >
+                <div className="w-12 h-12 rounded-2xl flex items-center justify-center text-2xl" style={{ background: `${scale.color}15` }}>
                   {scale.icon}
                 </div>
-                <h3 className="text-xl font-bold" style={{ color: scale.color }}>
-                  {scale.level} Level
-                </h3>
+                <h3 className="text-xl font-bold" style={{ color: scale.color }}>{scale.level} Level</h3>
               </div>
               <ul className="space-y-2">
                 {scale.actions.map((action, j) => (
                   <li key={j} className="flex items-start gap-2 text-sm text-foreground">
-                    <div
-                      className="w-1.5 h-1.5 rounded-full mt-1.5 flex-shrink-0"
-                      style={{ background: scale.color }}
-                    />
+                    <div className="w-1.5 h-1.5 rounded-full mt-1.5 flex-shrink-0" style={{ background: scale.color }} />
                     {action}
                   </li>
                 ))}
@@ -116,35 +98,47 @@ export default function SocialResponsibility() {
           <div className="flex items-start gap-4">
             <div className="text-4xl flex-shrink-0">⚠️</div>
             <div>
-              <h3 className="text-xl font-bold mb-2 text-orange-900">
-                Beware of Greenwashing
-              </h3>
+              <h3 className="text-xl font-bold mb-2 text-orange-900">Beware of Greenwashing</h3>
               <p className="text-sm text-orange-800 mb-4 leading-relaxed">
-                Corporate voluntary initiatives have consistently fallen short of what
-                science requires. Research and advocacy from environmental groups reveals
-                a pattern of industry self-regulation designed to protect profits, not
-                the planet.
+                Corporate voluntary initiatives have consistently fallen short of what science requires.
+                Research reveals a pattern of industry self-regulation designed to protect profits, not the planet.
               </p>
-              <ul className="space-y-2">
-                {greenwashingPoints.map((point, i) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-orange-800">
-                    <span className="font-bold flex-shrink-0">→</span>
-                    {point}
-                  </li>
-                ))}
+              <ul className="space-y-2 text-sm text-orange-800">
+                <li className="flex items-start gap-2">
+                  <span className="font-bold flex-shrink-0">→</span>
+                  <span>
+                    The Alliance to End Plastic Waste pledged $1.5 billion to fight plastic waste but
+                    achieved only 0.2% of its diversion target — approximately 34,000 of the 15 million
+                    tonnes it aimed to divert.<Cite ids={[20]} />
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-bold flex-shrink-0">→</span>
+                  <span>
+                    'Circular economy' narratives promoted by petrochemical companies consistently omit
+                    production <em>reduction</em> — the most effective intervention — focusing instead on
+                    recycling schemes that capture a fraction of actual waste.<Cite ids={[19]} />
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-bold flex-shrink-0">→</span>
+                  <span>
+                    Voluntary corporate pledges have been insufficient compared to the scale of continued
+                    plastic manufacturing investment, which runs into the hundreds of billions per year.<Cite ids={[19, 20]} />
+                  </span>
+                </li>
               </ul>
             </div>
           </div>
         </div>
 
-        {/* The ask — what you can do right now */}
+        {/* CTA */}
         <div className="section-reveal bg-gradient-to-br from-teal-600 to-cyan-600 text-white rounded-3xl p-10">
           <div className="max-w-2xl mx-auto text-center">
             <h3 className="text-2xl font-bold mb-4">Start Today</h3>
             <p className="text-white/80 text-sm mb-8 leading-relaxed">
-              Environmental responsibility isn't just for governments and corporations.
-              Every consumer choice sends a market signal. Collective action starts with
-              individual awareness.
+              Environmental responsibility isn't just for governments and corporations. Every consumer
+              choice sends a market signal. Collective action starts with individual awareness.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {[

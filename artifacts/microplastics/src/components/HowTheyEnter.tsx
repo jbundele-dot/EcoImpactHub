@@ -1,25 +1,30 @@
+import Cite from "./Cite";
+
 export default function HowTheyEnter() {
   const pathways = [
     {
       icon: "👕",
       color: "hsl(198 80% 35%)",
       title: "Synthetic Textiles",
-      desc: "Every time you wash a polyester garment, it sheds up to 700,000 microfibers. These pass through wastewater treatment and enter rivers and oceans.",
-      stat: "700,000 fibers/wash",
+      desc: "Every time a polyester garment is washed, it sheds up to 700,000 microfibers. These pass through wastewater treatment and enter rivers and oceans.",
+      stat: "~700,000 fibers/wash",
+      citeIds: [7],
     },
     {
       icon: "🚗",
       color: "hsl(38 92% 50%)",
       title: "Tire Wear",
-      desc: "As car tires wear down on roads, rubber particles are released into the environment. Rain washes them into storm drains, rivers, and eventually the ocean.",
+      desc: "As car tires wear down on roads, rubber particles are released into the environment. Rain washes them into storm drains, rivers, and eventually the ocean — making this the single largest source of ocean microplastics.",
       stat: "#1 source globally",
+      citeIds: [8],
     },
     {
       icon: "🍬",
       color: "hsl(262 60% 50%)",
       title: "Plastic Packaging",
-      desc: "Single-use plastics fragment under UV radiation and mechanical weathering, becoming smaller and smaller particles that spread through air and water.",
-      stat: "8M tonnes/year",
+      desc: "Single-use plastics fragment under UV radiation and mechanical weathering, becoming smaller particles that spread through air and water.",
+      stat: "8M tonnes/year to oceans",
+      citeIds: [2],
     },
     {
       icon: "🎣",
@@ -27,24 +32,25 @@ export default function HowTheyEnter() {
       title: "Fishing Gear",
       desc: "Lost or discarded fishing nets, lines, and traps (known as 'ghost gear') make up a significant portion of ocean plastic and break down into microplastics.",
       stat: "640,000 tonnes/year",
+      citeIds: [9],
     },
     {
       icon: "🌊",
       color: "hsl(198 60% 45%)",
       title: "Wastewater Discharge",
-      desc: "Microplastics from personal care products, textiles, and plastic degradation pass through sewage systems — many treatment plants can't filter them all.",
-      stat: "Up to 95% escapes",
+      desc: "Microplastics from textiles and plastic degradation pass through sewage systems. Even advanced wastewater treatment plants only capture a fraction, and billions of particles are discharged daily.",
+      stat: "Billions of particles/day",
+      citeIds: [11],
     },
     {
       icon: "💨",
       color: "hsl(0 60% 48%)",
       title: "Air Transport",
       desc: "Wind can carry microplastic particles thousands of kilometres. They have been found in rainfall on remote mountain peaks, far from any pollution source.",
-      stat: "Found at Everest peak",
+      stat: "Found at Everest summit",
+      citeIds: [10],
     },
   ];
-
-  const freshwaterSource = "Eerkes-Medrano et al. (2015) — Springer Nature";
 
   return (
     <section id="how-they-enter" className="py-24 bg-gradient-to-b from-background to-muted/30">
@@ -56,14 +62,10 @@ export default function HowTheyEnter() {
             <span className="gradient-text">Enter Our World?</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-            Microplastics reach our environment through many everyday activities
-            — from doing laundry to driving a car. Research from freshwater
-            ecosystems shows how they accumulate at every level of the food web.
+            Microplastics reach our environment through many everyday activities — from
+            doing laundry to driving a car. Research on freshwater ecosystems shows how
+            they accumulate at every level of the food web.<Cite ids={[5]} />
           </p>
-          <div className="mt-4 inline-flex items-center gap-2 text-xs text-muted-foreground">
-            <span className="source-badge">Source</span>
-            {freshwaterSource}
-          </div>
         </div>
 
         <div className="section-reveal grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-16">
@@ -81,15 +83,13 @@ export default function HowTheyEnter() {
                   {p.icon}
                 </div>
                 <div>
-                  <h3 className="font-bold mb-1" style={{ color: p.color }}>
-                    {p.title}
-                  </h3>
+                  <h3 className="font-bold mb-1" style={{ color: p.color }}>{p.title}</h3>
                   <p className="text-xs text-muted-foreground leading-relaxed mb-2">{p.desc}</p>
                   <span
                     className="text-xs font-bold px-2 py-0.5 rounded-full"
                     style={{ background: `${p.color}15`, color: p.color }}
                   >
-                    {p.stat}
+                    {p.stat}<Cite ids={p.citeIds} />
                   </span>
                 </div>
               </div>
@@ -97,7 +97,7 @@ export default function HowTheyEnter() {
           ))}
         </div>
 
-        {/* Flow diagram: environment journey */}
+        {/* Flow diagram */}
         <div className="section-reveal bg-white border border-border rounded-3xl p-8 shadow-sm">
           <h3 className="text-xl font-bold mb-6 text-center">The Journey of a Microplastic</h3>
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
@@ -117,9 +117,7 @@ export default function HowTheyEnter() {
                     {step.icon}
                   </div>
                   <div className="text-xs font-bold" style={{ color: step.color }}>{step.label}</div>
-                  <div className="text-xs text-muted-foreground max-w-20 leading-tight mt-0.5">
-                    {step.desc}
-                  </div>
+                  <div className="text-xs text-muted-foreground max-w-20 leading-tight mt-0.5">{step.desc}</div>
                 </div>
                 {i < arr.length - 1 && (
                   <div className="hidden md:flex items-center text-muted-foreground opacity-40">
@@ -133,10 +131,9 @@ export default function HowTheyEnter() {
           </div>
 
           <div className="mt-6 p-4 rounded-xl bg-cyan-50 border border-cyan-200 text-sm text-cyan-800">
-            <strong>Freshwater ecosystems are critical transmission routes.</strong> Research by
-            Eerkes-Medrano et al. (2015) documents how microplastics accumulate in freshwater
-            systems, moving from surface water into sediments and organisms, and ultimately
-            reaching human drinking water supplies.
+            <strong>Freshwater ecosystems are critical transmission routes.</strong> Eerkes-Medrano et al. (2015)<Cite ids={[5]} /> document
+            how microplastics accumulate in rivers and lakes, moving from surface water into sediments and organisms,
+            and ultimately reaching human drinking water supplies.
           </div>
         </div>
       </div>
