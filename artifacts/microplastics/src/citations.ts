@@ -51,7 +51,7 @@ export const citations: Citation[] = [
     title: "Microplastics in freshwater systems: a review of the emerging threats, identification of knowledge gaps and prioritisation of research needs",
     journal: "Water Research",
     vol: "75, 63–82",
-    url: "https://link.springer.com/article/10.1186/s12302-014-0012-7",
+    url: "https://doi.org/10.1016/j.watres.2015.02.012",
   },
   {
     id: 6,
@@ -85,7 +85,7 @@ export const citations: Citation[] = [
     year: 2016,
     title: "Ghost Gear: The Abandoned, Lost or Otherwise Discarded Fishing Gear",
     journal: "Food and Agriculture Organization of the United Nations",
-    url: "https://www.fao.org/documents/card/en/c/I6667E",
+    url: "https://www.fao.org/3/i6667e/i6667e.pdf",
   },
   {
     id: 10,
@@ -175,14 +175,6 @@ export const citations: Citation[] = [
     journal: "Global Environmental Politics (MIT Press)",
     vol: "21(2), 121–142",
     url: "https://doi.org/10.1162/glep_a_00592",
-  },
-  {
-    id: 20,
-    authors: "Minderoo Foundation",
-    year: 2023,
-    title: "Plastic Waste Makers Index — Alliance to End Plastic Waste Scorecard",
-    journal: "Minderoo Foundation / The Guardian",
-    url: "https://www.theguardian.com/environment/2023/may/18/alliance-to-end-plastic-waste-achieved-tiny-fraction-diversion-target-plastics-industry",
   },
   {
     id: 21,

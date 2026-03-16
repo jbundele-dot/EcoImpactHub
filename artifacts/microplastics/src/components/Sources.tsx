@@ -9,7 +9,7 @@ export default function Sources() {
     { label: "Freshwater & Pathways", ids: [5, 7, 8, 9, 10, 11] },
     { label: "Human Health", ids: [3, 6, 12, 13, 14, 15] },
     { label: "Anthropocene History", ids: [16, 17, 18, 4] },
-    { label: "Corporate Accountability", ids: [19, 20] },
+    { label: "Corporate Accountability", ids: [19] },
     { label: "Remote Contamination", ids: [10, 21] },
   ];
 

@@ -107,9 +107,9 @@ export default function SocialResponsibility() {
                 <li className="flex items-start gap-2">
                   <span className="font-bold flex-shrink-0">→</span>
                   <span>
-                    The Alliance to End Plastic Waste pledged $1.5 billion to fight plastic waste but
-                    achieved only 0.2% of its diversion target — approximately 34,000 of the 15 million
-                    tonnes it aimed to divert.<Cite ids={[20]} />
+                    Industry-led voluntary initiatives consistently fail to close the gap between
+                    pledged commitments and actual plastic waste reduced — a structural pattern
+                    documented across recycling and diversion programs.<Cite ids={[19]} />
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -123,8 +123,9 @@ export default function SocialResponsibility() {
                 <li className="flex items-start gap-2">
                   <span className="font-bold flex-shrink-0">→</span>
                   <span>
-                    Voluntary corporate pledges have been insufficient compared to the scale of continued
-                    plastic manufacturing investment, which runs into the hundreds of billions per year.<Cite ids={[19, 20]} />
+                    Mah (2021) argues that corporate sustainability frameworks are designed to
+                    future-proof capitalism, not the planet — preserving the conditions for continued
+                    plastic overproduction under the guise of green innovation.<Cite ids={[19]} />
                   </span>
                 </li>
               </ul>
