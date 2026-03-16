@@ -40,7 +40,7 @@ export default function WhatAre() {
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
             Microplastics are plastic particles smaller than{" "}
             <strong>5 millimetres</strong> in diameter — often invisible to the naked eye.
-            They come in two forms and have infiltrated every corner of our planet.<Cite ids={[5, 6]} />
+            They come in two forms and have infiltrated every corner of our planet.
           </p>
         </div>
 

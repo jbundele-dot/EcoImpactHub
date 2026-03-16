@@ -70,10 +70,9 @@ export default function HealthImpacts() {
         </div>
 
         {/* Stat callout */}
-        <div className="section-reveal mb-12 grid grid-cols-3 gap-4 text-center">
+        <div className="section-reveal mb-12 grid grid-cols-2 gap-4 text-center max-w-xl mx-auto">
           {[
             { num: "~5g", label: "Microplastics consumed weekly per person", sub: "≈ one credit card", citeIds: [3] },
-            { num: "~260g", label: "Plastic ingested per year on average", sub: "5g × 52 weeks", citeIds: [3] },
             { num: ">300", label: "Chemicals found in common plastics", sub: "many are toxic or untested", citeIds: [15] },
           ].map((s, i) => (
             <div key={i} className="stat-card bg-gradient-to-br from-red-50 to-orange-50 border border-red-100 rounded-2xl p-6">

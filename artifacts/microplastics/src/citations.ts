@@ -33,7 +33,7 @@ export const citations: Citation[] = [
     year: 2019,
     title: "No Plastic in Nature: Assessing Plastic Ingestion from Nature to People",
     journal: "WWF International Report",
-    url: "https://www.worldwildlife.org/pages/no-plastic-in-nature",
+    url: "https://www.worldwildlife.org/publications/no-plastic-in-nature-assessing-plastic-ingestion-from-nature-to-people",
   },
   {
     id: 4,
