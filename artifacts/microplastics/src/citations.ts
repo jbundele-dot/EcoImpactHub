@@ -33,7 +33,7 @@ export const citations: Citation[] = [
     year: 2019,
     title: "No Plastic in Nature: Assessing Plastic Ingestion from Nature to People",
     journal: "WWF International Report",
-    url: "https://wwfint.awsassets.panda.org/downloads/wwf_plastic_ingestion_web_spreads.pdf",
+    url: "https://www.worldwildlife.org/pages/no-plastic-in-nature",
   },
   {
     id: 4,
@@ -85,7 +85,7 @@ export const citations: Citation[] = [
     year: 2016,
     title: "Ghost Gear: The Abandoned, Lost or Otherwise Discarded Fishing Gear",
     journal: "Food and Agriculture Organization of the United Nations",
-    url: "https://www.fao.org/fishery/en/topic/4490",
+    url: "https://www.fao.org/documents/card/en/c/I6667E",
   },
   {
     id: 10,
@@ -180,9 +180,9 @@ export const citations: Citation[] = [
     id: 20,
     authors: "Minderoo Foundation",
     year: 2023,
-    title: "Plastic Waste Makers Index",
-    journal: "Minderoo Foundation",
-    url: "https://www.minderoo.org/plastic-waste-makers-index/",
+    title: "Plastic Waste Makers Index — Alliance to End Plastic Waste Scorecard",
+    journal: "Minderoo Foundation / The Guardian",
+    url: "https://www.theguardian.com/environment/2023/may/18/alliance-to-end-plastic-waste-achieved-tiny-fraction-diversion-target-plastics-industry",
   },
   {
     id: 21,
