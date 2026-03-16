@@ -10,7 +10,7 @@ export default function Sources() {
     { label: "Human Health", ids: [3, 6, 12, 13, 14, 15] },
     { label: "Anthropocene History", ids: [16, 17, 18, 4] },
     { label: "Corporate Accountability", ids: [19] },
-    { label: "Remote Contamination", ids: [10, 21] },
+    { label: "Remote Contamination", ids: [10, 20] },
   ];
 
   const additionalContext = [

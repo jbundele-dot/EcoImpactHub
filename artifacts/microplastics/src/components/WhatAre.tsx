@@ -118,7 +118,7 @@ export default function WhatAre() {
             <p className="text-sm text-teal-700 leading-relaxed">
               Microplastics have been detected in the remotest places on Earth — from the peak of
               Mount Everest<Cite ids={[10]} /> to the deepest point of the world's ocean in the
-              Mariana Trench.<Cite ids={[21]} /> No ecosystem on Earth remains untouched by plastic pollution.
+              Mariana Trench.<Cite ids={[20]} /> No ecosystem on Earth remains untouched by plastic pollution.
             </p>
           </div>
         </div>
