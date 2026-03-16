@@ -29,11 +29,12 @@ export const citations: Citation[] = [
   },
   {
     id: 3,
-    authors: "Dalberg / WWF",
+    authors: "Cox, K. D., et al.",
     year: 2019,
-    title: "No Plastic in Nature: Assessing Plastic Ingestion from Nature to People",
-    journal: "WWF International Report",
-    url: "https://www.worldwildlife.org/publications/no-plastic-in-nature-assessing-plastic-ingestion-from-nature-to-people",
+    title: "Human Consumption of Microplastics",
+    journal: "Environmental Science & Technology",
+    vol: "53(12), 7068–7074",
+    url: "https://doi.org/10.1021/acs.est.9b01517",
   },
   {
     id: 4,

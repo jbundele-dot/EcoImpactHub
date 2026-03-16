@@ -68,7 +68,7 @@ export default function Hero() {
         </h1>
 
         <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto mb-12 leading-relaxed">
-          Every week, the average person unknowingly consumes a credit card's worth of plastic.<Cite ids={[3]} />
+          Every week, the average person unknowingly consumes a credit card's worth of plastic.
           {" "}Microplastics are now found in our blood, lungs, and even unborn children — and the Anthropocene is to blame.
         </p>
 
